@@ -197,7 +197,7 @@ export function seedDatabase(dbPath = getDbPath()): { orders: number; lines: num
   }
 
   const db = new Database(dbPath);
-  db.pragma("journal_mode = WAL");
+  db.pragma("journal_mode = DELETE");
   db.pragma("foreign_keys = ON");
   db.exec(fs.readFileSync(getSchemaPath(), "utf8"));
 

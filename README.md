@@ -4,7 +4,9 @@ A portfolio demo of a B2B sales and operations analytics dashboard. It is the re
 
 The company, customers, and transactions are fictional. The stack is real: Next.js App Router, TypeScript, Tailwind CSS, Recharts, and SQLite queried with readable SQL.
 
-**Live demo:** deploy this repository to Vercel (instructions below). No paid services or secrets are required.
+**Live demo:** https://nextjs-sales-dashboard-beige.vercel.app
+
+No paid services or secrets are required to run or deploy this demo.
 
 ## Screenshots
 
